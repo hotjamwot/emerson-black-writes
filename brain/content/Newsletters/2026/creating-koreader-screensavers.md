@@ -1,7 +1,7 @@
 ---
 publish: true
-date: 2926-10-26
-created: 2926-10-26
+date: 2026-10-26
+created: 2026-10-26
 title: Creating Your Own Screensavers for Your eReader
 description: 35 free to download PNGs to spice up your ereading experience
 tags:

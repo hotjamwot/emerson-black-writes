@@ -3,7 +3,7 @@
 # Double-click to run, then open http://localhost:8080  (Ctrl-C in the window stops it).
 set -euo pipefail
 
-REPO="$HOME/Movies/PROJECTS/Websites/EBW website"
+REPO="$HOME/Documents/42 Code/42.50 Websites/EBW website"
 BRAIN="$REPO/brain"
 
 # Node 22 is keg-only under Homebrew, so put it ahead of any older node.

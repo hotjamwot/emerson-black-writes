@@ -3,9 +3,9 @@
 # Double-click to publish. Fails loudly on any error (set -euo).
 set -euo pipefail
 
-VAULT="$HOME/Documents/Obsidian/Nexus/projects/Stormhouse/Emerson Black"
-IMAGES="$HOME/Documents/Obsidian/Nexus/organise/Images/newsletters"
-REPO="$HOME/Movies/PROJECTS/Websites/EBW website"
+VAULT="$HOME/Nexus/projects/Stormhouse/Emerson Black"
+IMAGES="$HOME/Nexus/organise/Images/newsletters"
+REPO="$HOME/Documents/42 Code/42.50 Websites/EBW website"
 CONTENT="$REPO/brain/content"
 
 # 1. Mirror notes (drafts excluded: kept out of the repo AND hidden by ExplicitPublish)

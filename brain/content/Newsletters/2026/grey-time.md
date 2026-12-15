@@ -1,8 +1,8 @@
 ---
 title: You Have Over 200,000 Hours to Play With; Don't Waste Them
 description: Find the Grey Time and snatch it back
-date: 2026-10-11
-created: 2026-10-11
+date: 2026-10-20
+created: 2026-10-20
 updated:
 tags:
   - mindset
